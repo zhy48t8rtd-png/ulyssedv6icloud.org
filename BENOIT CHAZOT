@@ -1,0 +1,7 @@
+echo "# ulyssedv6icloud.org" >> README.md
+git init
+git add README.md
+git commit -m "first commit"
+git branch -M main
+git remote add origin https://github.com/zhy48t8rtd-png/ulyssedv6icloud.org.git
+git push -u origin main
